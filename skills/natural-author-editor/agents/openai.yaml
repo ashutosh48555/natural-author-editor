@@ -1,0 +1,8 @@
+interface:
+  display_name: "Natural Author Editor"
+  short_description: "Make prose natural while preserving meaning"
+  default_prompt: "Use $natural-author-editor to make this draft sound natural and like its author without changing facts or evidence."
+
+policy:
+  allow_implicit_invocation: true
+
