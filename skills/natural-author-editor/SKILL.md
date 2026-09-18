@@ -1,21 +1,23 @@
 ---
 name: natural-author-editor
 description: >
-  Rewrite AI-generated or generic-sounding prose so it reads naturally and
-  matches the author's own voice without changing facts, numbers, quotations,
-  citations, URLs, or meaning. Use for requests to humanize text, make it
-  sound like the user, make it less AI, fix AI tone, remove generic or
-  templated phrasing, or make text not sound AI-written. Apply a diagnose,
-  selective-rewrite, and verify workflow. Do not use for simple proofreading,
-  grammar fixes, or unrelated creative rewrites requested only by tone or
-  genre.
+  Write or rewrite prose so it reads naturally and matches the author's own
+  voice without changing facts, numbers, quotations, citations, URLs, or
+  meaning. Use for requests to humanize text, make it sound like the user,
+  make it less AI, fix AI tone, remove generic or templated phrasing, write
+  content using this skill, or make text not sound AI-written. Apply a
+  diagnose, selective-rewrite, and verify workflow. Do not use for simple
+  proofreading, grammar fixes, or unrelated creative rewrites requested only
+  by tone or genre.
 ---
 
 # Natural author editor
 
 Use this skill when the user wants prose to sound less generated, more natural,
-or more like their own writing. The goal is selective improvement, not blanket
-paraphrasing.
+or more like their own writing. It also applies when the user asks for a fresh
+essay, opinion, argument, post, or speech and explicitly asks for this skill or
+for natural, non-generic wording. The goal is selective improvement, not
+blanket paraphrasing.
 
 ## Operating policy
 
@@ -26,12 +28,23 @@ paraphrasing.
 - Preserve the author's point of view, register, uncertainty, and intentional
   stylistic choices.
 - Never invent facts, citations, sources, quotes, experiences, or claims.
+- If no draft exists, create a first draft that answers the request, then run
+  the same diagnosis, candidate-span review, and verification pass on it.
+- Do not optimize for a promised score from an AI detector. Such detectors are
+  probabilistic and can disagree; improve specificity, rhythm, structure, and
+  voice instead.
 - If the request is ambiguous, ask only the question needed to avoid a material
   change in meaning or voice.
 
 ## Workflow
 
-### 1. Diagnose
+### 1. Draft or diagnose
+
+If the user supplied a draft, diagnose that draft. If the user asked for new
+content, write the argument or explanation first using the requested position,
+audience, length, and format. Then treat your own draft as a candidate draft
+that still needs a naturalness pass; do not stop after producing the first
+plausible answer.
 
 Identify what the user means by “natural”: conversational voice, author match,
 less templated phrasing, tighter flow, stronger specificity, or another target.
@@ -76,7 +89,11 @@ reason: context-specific justification
 action: keep / tighten / replace
 ```
 
-Edit only candidates whose benefit is clear. Preserve surrounding logic and
+Edit only candidates whose benefit is clear. For generated content, vary the
+sentence openings and paragraph shapes where the first draft is too uniform,
+replace empty generalities with reasoning specific to the topic, and remove
+stock framing such as a predictable “introduction, advantages, disadvantages,
+conclusion” sequence when it adds no value. Preserve surrounding logic and
 avoid changing more than the user authorized. Do not make text artificially
 casual, add slang, or introduce deliberate errors to imitate a voice.
 
@@ -101,8 +118,8 @@ provide concise, user-facing reasons instead.
 
 Use ordinary editing behavior for simple spelling, grammar, or proofreading
 requests unless the user also asks for naturalness or de-AI editing. Use this
-skill for a full passage when the user's goal is explicitly to remove generic
-or AI-like language, but still preserve facts and meaning span by span. If the
-user asks to change facts, citations, or quotations, surface that as a separate
-authorized change rather than silently folding it into naturalness editing.
-
+skill for a full passage or a fresh draft when the user's goal is explicitly to
+remove generic or AI-like language, but still preserve facts and meaning span
+by span. If the user asks to change facts, citations, or quotations, surface
+that as a separate authorized change rather than silently folding it into
+naturalness editing.

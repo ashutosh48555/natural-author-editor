@@ -11,4 +11,4 @@
 
 - `v1.1.0` — initial portable skill package
 - `v1.1.1` — GitHub-ready distribution metadata and documentation
-
+- `v1.1.2` — fresh-content naturalness pass and broader invocation routing
