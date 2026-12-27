@@ -1,125 +1,155 @@
 ---
 name: natural-author-editor
 description: >
-  Write or rewrite prose so it reads naturally and matches the author's own
-  voice without changing facts, numbers, quotations, citations, URLs, or
-  meaning. Use for requests to humanize text, make it sound like the user,
-  make it less AI, fix AI tone, remove generic or templated phrasing, write
-  content using this skill, or make text not sound AI-written. Apply a
-  diagnose, selective-rewrite, and verify workflow. Do not use for simple
-  proofreading, grammar fixes, or unrelated creative rewrites requested only
-  by tone or genre.
+  Edit prose so it reads naturally and in the author's own voice, then check the
+  edit against the original so that no claim moved: numbers, limits ("up to"),
+  hedges ("may"), negations, conditions, quotes, links and names. Use it to
+  humanize text, make it sound like the user, make it less AI, fix the AI tone,
+  or remove generic or templated phrasing, also when the user only says a draft
+  "sounds like ChatGPT". Use it to write a new post, essay, email or speech when
+  the user asks for natural wording. Use it as well to check what somebody
+  else's rewrite, or another tool's, changed in a text ("did this edit change
+  the meaning?"). Not for plain proofreading, grammar fixes, translation, or a
+  creative rewrite in another tone or genre.
+license: MIT
 ---
 
 # Natural author editor
 
-Use this skill when the user wants prose to sound less generated, more natural,
-or more like their own writing. It also applies when the user asks for a fresh
-essay, opinion, argument, post, or speech and explicitly asks for this skill or
-for natural, non-generic wording. The goal is selective improvement, not
-blanket paraphrasing.
+An edit for tone goes wrong in two ways. It leaves the text sounding generated,
+or it reads well and says something the author did not say: "may reduce" becomes
+"reduces", "up to 30%" becomes "30%", a caveat disappears because it was dull.
+The second kind is worse, because nobody notices it. This skill edits for the
+first and checks for the second.
 
-## Operating policy
+## Pick the job
 
-- Understand the user's intent, audience, genre, and requested scope first.
-- Do not rewrite the entire document by default.
-- Treat a detected pattern as a candidate for review, never as a mandatory edit.
-- Prefer the smallest change that fixes the actual naturalness problem.
-- Preserve the author's point of view, register, uncertainty, and intentional
-  stylistic choices.
-- Never invent facts, citations, sources, quotes, experiences, or claims.
-- If no draft exists, create a first draft that answers the request, then run
-  the same diagnosis, candidate-span review, and verification pass on it.
-- Do not optimize for a promised score from an AI detector. Such detectors are
-  probabilistic and can disagree; improve specificity, rhythm, structure, and
-  voice instead.
-- If the request is ambiguous, ask only the question needed to avoid a material
-  change in meaning or voice.
+| The user wants | Do |
+|---|---|
+| A draft edited | Steps 1 to 5 |
+| New text in natural wording | Write it from what they gave you, then steps 2 to 5 on your own draft |
+| To know what an edit changed | Step 4 only, on the two versions. Rewrite nothing |
+| To know what sounds generated | Name the spots and why, with a suggestion for each. Rewrite nothing |
 
-## Workflow
+## 1. Read the draft first
 
-### 1. Draft or diagnose
+Work out who is speaking, to whom, and what the text has to achieve. Take the
+voice from the user's own writing: this draft, a sample they give, earlier
+messages in the thread. Without any of that, aim for plain and specific, and
+don't invent a personality. `references/voice.md` has more on matching a voice
+and on what each genre needs.
 
-If the user supplied a draft, diagnose that draft. If the user asked for new
-content, write the argument or explanation first using the requested position,
-audience, length, and format. Then treat your own draft as a candidate draft
-that still needs a naturalness pass; do not stop after producing the first
-plausible answer.
+If a file holds the original, leave it unchanged until step 4 is done. If the
+text came in the chat and you can write files, save it to one now. You need
+both versions for the check.
 
-Identify what the user means by “natural”: conversational voice, author match,
-less templated phrasing, tighter flow, stronger specificity, or another target.
-Inspect the draft for candidate spans such as throat-clearing openings,
-generic transitions, repetitive conclusions, inflated abstractions, unnecessary
-hedging, formulaic headings, and unnatural rhythm. Use the relevant guidance in
-`references/pattern-taxonomy.md`.
+## 2. Rewrite it the way this person would say it
 
-### 2. Build a preservation ledger
+Look at where the draft comes from, because that decides how far you go.
 
-Before editing, extract and protect:
+**Generated or assembled text** needs more than a trim. Taking out the worst
+phrases leaves a tidy text that still reads like a form letter. Think of the
+author telling this to this reader, and write that:
 
-- names, entities, and relationships
-- numbers, units, dates, ranges, and calculated results
-- citations, references, URLs, and attribution
-- quotations and quoted wording
-- technical terms, formulas, code, and domain-specific labels
-- explicit factual claims, scope limits, and uncertainty
-- user-specified phrases that must remain
+- Start with what the reader came for: the refund, the outage, the ask. The
+  background follows.
+- Tell events as events. A bolded timeline or a list of labels usually wants to
+  be two or three sentences. Keep a list when the reader will scan it or act on
+  it item by item.
+- Put a person in front of the verb where the draft says who acted. "We went
+  through your account", "it usually shows up in 5 to 7 days".
+- Use the words people use for the thing when they talk: "go up", "find out",
+  "about", contractions if the genre takes them.
+- Let sentences follow the thought. Join what belongs together, and let a short
+  one stand when it is short.
+- Cut what says nothing: the announced topic, the contrast nobody asked for
+  ("it's not just a tool, it's a partner"), "robust" and "seamless", the
+  closing line with a moral, thanks and offers of help from a template.
 
-Read `references/preservation.md` when the draft contains evidence, technical
-content, or other locked material.
+**The author's own writing** needs a light hand. Fix the spots that bother them
+and leave the rest word for word. If the draft is fine, say so and return it.
 
-### 3. Match author and genre
+If you can't tell, ask what the text already is, or judge by the draft: a stock
+opening, bold labels and even paragraphs point to the first kind.
 
-Infer voice only from the supplied writing and explicit user guidance. Consider
-diction, sentence length, rhythm, directness, formality, point of view,
-metaphor density, and tolerance for repetition. Keep genre conventions intact:
-research, email, essay, report, application, documentation, and marketing copy
-need different kinds of naturalness. Read `references/voice-and-genre.md` when
-the genre or author profile is important to the edit.
+Be bold with the wording. Steps 3 and 4 are there so that you can be: every
+claim gets compared with the original before the text goes back. A rewrite that
+moves nothing because it changed nothing has not done the job.
 
-### 4. Select and rewrite spans
+`references/patterns.md` has the usual tells with examples, and says when to
+keep one.
 
-For each candidate, privately assess:
+If what is missing is a fact only the user has, ask for it or leave a visible
+gap like `[which customers?]`. Never fill the gap yourself.
 
-```text
-candidate: exact text span
-pattern: why it may sound generic or mismatched
-confidence: low / medium / high
-reason: context-specific justification
-action: keep / tighten / replace
+## 3. Keep the strength of every claim
+
+New words, same claim. A claim is more than its subject and verb, so carry over
+the small words that say how far it goes:
+
+| Kind | In the draft | An edit that breaks it |
+|---|---|---|
+| Certainty | "may cut load time" | "cuts load time" |
+| Credit | "helped reduce errors" | "reduced errors" |
+| Limit | "up to 6 hours", "almost 300" | "6 hours", "over 300" |
+| Scope | "some customers", "often" | "customers", "usually" |
+| Condition | "unless the card has expired" | the clause is cut |
+| Duty | "must sign", "we recommend" | "should sign", "you must" |
+| Actor | "the file was deleted" | "you deleted the file" |
+| Status | "we're looking into it" | "we'll fix it" |
+
+These words often look like the padding you are removing. The test is whether
+the sentence would still be true, and still be what the author can stand
+behind, without the word. "It is important to note that" can go. "In early
+tests" can't.
+
+It works in both directions. Don't make a firm offer sound tentative, and don't
+turn an acknowledgement into an apology.
+
+Quotes, code, links, citations and names stay exactly as they are. If the user
+asks you to change a fact, do it and name it in your answer.
+
+`references/claims.md` has worked examples for the harder cases.
+
+## 4. Check the edit
+
+If you can run Python, compare the two versions:
+
+```bash
+python3 <this skill's folder>/scripts/check_edit.py --pairs original.md edited.md
 ```
 
-Edit only candidates whose benefit is clear. For generated content, vary the
-sentence openings and paragraph shapes where the first draft is too uniform,
-replace empty generalities with reasoning specific to the topic, and remove
-stock framing such as a predictable “introduction, advantages, disadvantages,
-conclusion” sequence when it adds no value. Preserve surrounding logic and
-avoid changing more than the user authorized. Do not make text artificially
-casual, add slang, or introduce deliberate errors to imitate a voice.
+It needs only the standard library and sends nothing anywhere. For a file under
+git, `--git HEAD file.md` compares it with the last commit.
 
-### 5. Verify
+Then go through the output in order:
 
-Compare the draft and revision after editing. Reject and retry any change that
-mutates a protected item, changes the strength of a claim, removes necessary
-qualification, changes speaker attribution, alters a quote, or introduces an
-unsupported detail. Then check that the revised prose remains coherent and
-fits the requested author and genre. Use `references/evaluation.md` for a
-structured final pass.
+1. **CHANGED** lines are differences in numbers, limits, dates, quotes, links or
+   code. Restore each one, unless the user asked for that change.
+2. **CHECK** lines are places where a hedge, negation, condition or similar word
+   seems to be gone. Read both sentences. Restore the claim, or decide that it
+   is still there in other words.
+3. **Claims to read side by side** are all the sentences that say something
+   checkable. Read each pair and ask whether the author would sign the second
+   if they had only approved the first. This is where you catch what the rules
+   can't: who did it, what was promised, what came first.
 
-## Output
+Fix what you find, and run it again after a fix. A clean report means that none
+of the script's patterns fired. It doesn't prove the meaning is the same, so
+don't tell the user that it does. The rules are English; for other languages
+rely on the third part and on your own reading.
 
-Return the revised text in the format the user requested. Keep explanation
-short unless the user asks for a diagnosis. When useful, report a compact
-summary such as the number of spans edited, protected items preserved, and
-candidate edits intentionally rejected. Do not expose private chain-of-thought;
-provide concise, user-facing reasons instead.
+If you can't run code, do the third part by hand: list the original sentences
+that carry a number or a word from the table in step 3, and find each one in
+your edit.
 
-## Boundaries
+## 5. Answer
 
-Use ordinary editing behavior for simple spelling, grammar, or proofreading
-requests unless the user also asks for naturalness or de-AI editing. Use this
-skill for a full passage or a fresh draft when the user's goal is explicitly to
-remove generic or AI-like language, but still preserve facts and meaning span
-by span. If the user asks to change facts, citations, or quotations, surface
-that as a separate authorized change rather than silently folding it into
-naturalness editing.
+Give the edited text first, in the format the user asked for. Then, only if
+there is something to say, a short note with:
+
+- a claim you changed on purpose, or were unsure about
+- a gap that needs a fact from the user
+
+Don't list every edit unless they ask. Don't promise that a detector will read
+the text as human, and don't add mistakes or slang to fool one.
