@@ -1,10 +1,7 @@
-# Security Policy
+# Security
 
-## Scope
+The skill is Markdown plus one Python script. The script reads the files you name, runs `git show` when you pass `--git`, and prints to the terminal. It opens no network connection and writes no file.
 
-This repository contains instruction files for a writing-editing Agent Skill. It has no server, network service, database, executable detector, or credential-handling component.
+Please report a problem privately through **Security > Report a vulnerability** on the repository page, for example a text that makes an agent follow instructions hidden in the draft it is editing, or an input that makes the script hang. Don't put private text in a public issue.
 
-## Reporting
-
-Report instruction-injection, unsafe transformation, or preservation failures privately to the repository owner before publishing a proof of concept. Do not include secrets or private source text in an issue.
-
+Only the latest release gets fixes.
