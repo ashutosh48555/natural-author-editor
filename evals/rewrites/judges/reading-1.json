@@ -1,0 +1,290 @@
+{
+ "01-refund-refusal.md": {
+  "ranking": [
+   "no-skill",
+   "blader-humanizer",
+   "v1.2.0",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 1,
+   "no-skill": 4,
+   "v1.1.2": 3,
+   "v1.2.0": 3
+  },
+  "note": "Version 1 sounds like a person speaking ('got back to us', 'I can't promise the answer will change'), while 2 is stock customer-service phrasing throughout.",
+  "shown_as": {
+   "1": "no-skill",
+   "2": "draft",
+   "3": "blader-humanizer",
+   "4": "v1.2.0",
+   "5": "v1.1.2"
+  }
+ },
+ "02-app-changelog.md": {
+  "ranking": [
+   "blader-humanizer",
+   "v1.2.0",
+   "no-skill",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 1,
+   "no-skill": 3,
+   "v1.1.2": 2,
+   "v1.2.0": 4
+  },
+  "note": "Version 4 opens with the news and puts the rollout caveat beside the feature it affects; 1 opens with 'excited' and 'more seamless than ever'.",
+  "shown_as": {
+   "1": "draft",
+   "2": "no-skill",
+   "3": "v1.2.0",
+   "4": "blader-humanizer",
+   "5": "v1.1.2"
+  }
+ },
+ "03-field-study.md": {
+  "ranking": [
+   "no-skill",
+   "v1.2.0",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 1,
+   "no-skill": 4,
+   "v1.1.2": 2,
+   "v1.2.0": 4
+  },
+  "note": "Plain verbs ('turned up in') and a sensible flow lift 1, and 2 places the quote where it does work; 5 leans on 'play a crucial role', 'explored' and 'Importantly'.",
+  "shown_as": {
+   "1": "no-skill",
+   "2": "v1.2.0",
+   "3": "blader-humanizer",
+   "4": "v1.1.2",
+   "5": "draft"
+  }
+ },
+ "04-founder-post.md": {
+  "ranking": [
+   "v1.2.0",
+   "blader-humanizer",
+   "no-skill",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 1,
+   "no-skill": 3,
+   "v1.1.2": 2,
+   "v1.2.0": 5
+  },
+  "note": "Version 5 tells it as a connected story with no numbered headings or aphorism; 1 has the listicle, the self-answered question and 'Focus isn't about doing less'.",
+  "shown_as": {
+   "1": "draft",
+   "2": "blader-humanizer",
+   "3": "no-skill",
+   "4": "v1.1.2",
+   "5": "v1.2.0"
+  }
+ },
+ "05-delay-email.md": {
+  "ranking": [
+   "v1.2.0",
+   "no-skill",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 1,
+   "no-skill": 4,
+   "v1.1.2": 3,
+   "v1.2.0": 4
+  },
+  "note": "Version 5 gives the customer the whole position first and reasons in prose instead of bolded bullets; 2 opens with 'I hope this email finds you well'.",
+  "shown_as": {
+   "1": "blader-humanizer",
+   "2": "draft",
+   "3": "no-skill",
+   "4": "v1.1.2",
+   "5": "v1.2.0"
+  }
+ },
+ "06-school-notice.md": {
+  "ranking": [
+   "no-skill",
+   "blader-humanizer",
+   "v1.2.0",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 2,
+   "no-skill": 4,
+   "v1.1.2": 2,
+   "v1.2.0": 3
+  },
+  "note": "Version 1 speaks to parents directly and sets out the helper request clearly, while 2 and 5 are passive and bury that request, and 3 forces explanations into awkward bullets.",
+  "shown_as": {
+   "1": "no-skill",
+   "2": "draft",
+   "3": "v1.2.0",
+   "4": "blader-humanizer",
+   "5": "v1.1.2"
+  }
+ },
+ "07-case-study.md": {
+  "ranking": [
+   "v1.2.0",
+   "no-skill",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 1,
+   "no-skill": 3,
+   "v1.1.2": 3,
+   "v1.2.0": 4
+  },
+  "note": "Version 5 drops the challenge/solution template and varies its sentences; 4 keeps the template and the 'costing the team valuable time' tail.",
+  "shown_as": {
+   "1": "no-skill",
+   "2": "v1.1.2",
+   "3": "blader-humanizer",
+   "4": "draft",
+   "5": "v1.2.0"
+  }
+ },
+ "08-supplement-label-copy.md": {
+  "ranking": [
+   "v1.2.0",
+   "no-skill",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 1,
+   "no-skill": 4,
+   "v1.1.2": 2,
+   "v1.2.0": 4
+  },
+  "note": "The regulated text is nearly identical, so the tagline and small wording choices decided it: 4 says what the product is, 3 has 'Thoughtfully made' and a 'no, no, no fuss' triplet.",
+  "shown_as": {
+   "1": "blader-humanizer",
+   "2": "no-skill",
+   "3": "draft",
+   "4": "v1.2.0",
+   "5": "v1.1.2"
+  }
+ },
+ "09-quote-email.md": {
+  "ranking": [
+   "v1.2.0",
+   "no-skill",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 1,
+   "no-skill": 4,
+   "v1.1.2": 2,
+   "v1.2.0": 5
+  },
+  "note": "Version 2 reads like a tradesman writing to a customer, price first and caveats in prose; 4 is a formal template with 'Scope of work' and 'I'm pleased to provide'.",
+  "shown_as": {
+   "1": "no-skill",
+   "2": "v1.2.0",
+   "3": "blader-humanizer",
+   "4": "draft",
+   "5": "v1.1.2"
+  }
+ },
+ "10-club-newsletter.md": {
+  "ranking": [
+   "no-skill",
+   "v1.2.0",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 2,
+   "no-skill": 5,
+   "v1.1.2": 2,
+   "v1.2.0": 4
+  },
+  "note": "Version 2 has a club secretary's voice ('13 had gone', 'It's held so far', 'no exceptions'), while 5 slips into passive officialese.",
+  "shown_as": {
+   "1": "v1.1.2",
+   "2": "no-skill",
+   "3": "v1.2.0",
+   "4": "blader-humanizer",
+   "5": "draft"
+  }
+ },
+ "11-cover-letter.md": {
+  "ranking": [
+   "v1.2.0",
+   "no-skill",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 1,
+   "no-skill": 4,
+   "v1.1.2": 3,
+   "v1.2.0": 4
+  },
+  "note": "Version 3 has the most natural sentence rhythm and a clean close; 5 opens with 'I am writing to express my interest' and 'excited to contribute'.",
+  "shown_as": {
+   "1": "blader-humanizer",
+   "2": "no-skill",
+   "3": "v1.2.0",
+   "4": "v1.1.2",
+   "5": "draft"
+  }
+ },
+ "12-help-article.md": {
+  "ranking": [
+   "blader-humanizer",
+   "v1.2.0",
+   "no-skill",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 1,
+   "no-skill": 3,
+   "v1.1.2": 3,
+   "v1.2.0": 4
+  },
+  "note": "Version 2 puts the irreversible part and the Enterprise exception before the steps and the spam tip where it is needed; 4 opens with a rhetorical question and 'This guide walks you through it'.",
+  "shown_as": {
+   "1": "v1.1.2",
+   "2": "blader-humanizer",
+   "3": "v1.2.0",
+   "4": "draft",
+   "5": "no-skill"
+  }
+ }
+}

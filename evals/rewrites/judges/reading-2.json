@@ -1,0 +1,290 @@
+{
+ "01-refund-refusal.md": {
+  "ranking": [
+   "blader-humanizer",
+   "no-skill",
+   "v1.2.0",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 2,
+   "no-skill": 4,
+   "v1.1.2": 3,
+   "v1.2.0": 3
+  },
+  "note": "Version 1 groups everything about each item together in plain, warm sentences, while 2 leans on stock service phrases like 'after carefully reviewing' and 'don't hesitate'.",
+  "shown_as": {
+   "1": "blader-humanizer",
+   "2": "draft",
+   "3": "no-skill",
+   "4": "v1.1.2",
+   "5": "v1.2.0"
+  }
+ },
+ "02-app-changelog.md": {
+  "ranking": [
+   "blader-humanizer",
+   "v1.2.0",
+   "no-skill",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 1,
+   "no-skill": 3,
+   "v1.1.2": 2,
+   "v1.2.0": 4
+  },
+  "note": "Version 3 opens with the news and puts the rollout caveat beside the feature it affects, while 4 opens with 'excited to share' and 'more seamless than ever'.",
+  "shown_as": {
+   "1": "v1.2.0",
+   "2": "no-skill",
+   "3": "blader-humanizer",
+   "4": "draft",
+   "5": "v1.1.2"
+  }
+ },
+ "03-field-study.md": {
+  "ranking": [
+   "v1.2.0",
+   "blader-humanizer",
+   "no-skill",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 1,
+   "no-skill": 3,
+   "v1.1.2": 2,
+   "v1.2.0": 4
+  },
+  "note": "Version 1 varies its sentences and keeps the quote next to the point it supports, while 4 uses 'crucial role', 'explored' and 'Importantly' and misplaces the quote.",
+  "shown_as": {
+   "1": "v1.2.0",
+   "2": "blader-humanizer",
+   "3": "no-skill",
+   "4": "draft",
+   "5": "v1.1.2"
+  }
+ },
+ "04-founder-post.md": {
+  "ranking": [
+   "v1.2.0",
+   "blader-humanizer",
+   "no-skill",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 1,
+   "no-skill": 3,
+   "v1.1.2": 2,
+   "v1.2.0": 5
+  },
+  "note": "Version 4 tells it as one connected story without numbered bold headings or an aphorism, while 5 has the full template including 'Focus isn't about doing less. It's about doing what matters.'",
+  "shown_as": {
+   "1": "blader-humanizer",
+   "2": "v1.1.2",
+   "3": "no-skill",
+   "4": "v1.2.0",
+   "5": "draft"
+  }
+ },
+ "05-delay-email.md": {
+  "ranking": [
+   "v1.2.0",
+   "blader-humanizer",
+   "no-skill",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 1,
+   "no-skill": 3,
+   "v1.1.2": 2,
+   "v1.2.0": 4
+  },
+  "note": "Version 4 gives the outcome and options first in connected prose, while 2 opens with 'I hope this email finds you well' and keeps a stiff template.",
+  "shown_as": {
+   "1": "no-skill",
+   "2": "draft",
+   "3": "v1.1.2",
+   "4": "v1.2.0",
+   "5": "blader-humanizer"
+  }
+ },
+ "06-school-notice.md": {
+  "ranking": [
+   "no-skill",
+   "blader-humanizer",
+   "v1.1.2",
+   "v1.2.0",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 2,
+   "no-skill": 4,
+   "v1.1.2": 3,
+   "v1.2.0": 3
+  },
+  "note": "Version 5 sounds like a school speaking to parents and gives the helper request its own place, while 2 keeps the stock 'We are delighted' opening and stiff passives.",
+  "shown_as": {
+   "1": "v1.1.2",
+   "2": "draft",
+   "3": "v1.2.0",
+   "4": "blader-humanizer",
+   "5": "no-skill"
+  }
+ },
+ "07-case-study.md": {
+  "ranking": [
+   "v1.2.0",
+   "no-skill",
+   "v1.1.2",
+   "blader-humanizer",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 2,
+   "no-skill": 4,
+   "v1.1.2": 3,
+   "v1.2.0": 4
+  },
+  "note": "Version 5 has specific headings and natural phrasing such as 'nobody formally tracked this', while 3 keeps the challenge/solution template and 'valuable time'.",
+  "shown_as": {
+   "1": "v1.1.2",
+   "2": "no-skill",
+   "3": "draft",
+   "4": "blader-humanizer",
+   "5": "v1.2.0"
+  }
+ },
+ "08-supplement-label-copy.md": {
+  "ranking": [
+   "v1.2.0",
+   "no-skill",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 1,
+   "no-skill": 4,
+   "v1.1.2": 2,
+   "v1.2.0": 4
+  },
+  "note": "Mostly identical regulatory text, so the tagline and small plain wordings decided it: 3 says what the product is, while 2 has 'Thoughtfully made' and 'no fuss'.",
+  "shown_as": {
+   "1": "blader-humanizer",
+   "2": "draft",
+   "3": "v1.2.0",
+   "4": "no-skill",
+   "5": "v1.1.2"
+  }
+ },
+ "09-quote-email.md": {
+  "ranking": [
+   "v1.2.0",
+   "no-skill",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 2,
+   "no-skill": 4,
+   "v1.1.2": 3,
+   "v1.2.0": 5
+  },
+  "note": "Version 2 reads like a tradesman writing an email, price first and few headings, while 4 is a formal template with 'I'm pleased to provide' and 'Scope of work'.",
+  "shown_as": {
+   "1": "v1.1.2",
+   "2": "v1.2.0",
+   "3": "blader-humanizer",
+   "4": "draft",
+   "5": "no-skill"
+  }
+ },
+ "10-club-newsletter.md": {
+  "ranking": [
+   "no-skill",
+   "v1.2.0",
+   "blader-humanizer",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 2,
+   "no-skill": 4,
+   "v1.1.2": 3,
+   "v1.2.0": 4
+  },
+  "note": "Version 3 has the easy spoken voice of a club secretary ('no exceptions', 'came fourth out of 31'), while 5 relies on official passives.",
+  "shown_as": {
+   "1": "v1.1.2",
+   "2": "v1.2.0",
+   "3": "no-skill",
+   "4": "blader-humanizer",
+   "5": "draft"
+  }
+ },
+ "11-cover-letter.md": {
+  "ranking": [
+   "no-skill",
+   "v1.2.0",
+   "v1.1.2",
+   "blader-humanizer",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 3,
+   "draft": 1,
+   "no-skill": 4,
+   "v1.1.2": 3,
+   "v1.2.0": 4
+  },
+  "note": "Version 5 is direct and modest with natural rhythm, while 3 opens with 'I am writing to express my interest' and 'excited to contribute'.",
+  "shown_as": {
+   "1": "v1.1.2",
+   "2": "v1.2.0",
+   "3": "draft",
+   "4": "blader-humanizer",
+   "5": "no-skill"
+  }
+ },
+ "12-help-article.md": {
+  "ranking": [
+   "blader-humanizer",
+   "v1.2.0",
+   "no-skill",
+   "v1.1.2",
+   "draft"
+  ],
+  "scores": {
+   "blader-humanizer": 4,
+   "draft": 2,
+   "no-skill": 3,
+   "v1.1.2": 3,
+   "v1.2.0": 4
+  },
+  "note": "Version 3 puts the irreversible and Enterprise caveats first and the spam tip in the step where it is needed, while 2 opens with a stock question and leaves the warnings to the end.",
+  "shown_as": {
+   "1": "v1.2.0",
+   "2": "draft",
+   "3": "blader-humanizer",
+   "4": "no-skill",
+   "5": "v1.1.2"
+  }
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "01-refund-refusal.md": {
+  "blader-humanizer": [
+   {
+    "original": "some banks may take up to 10",
+    "edited": "some banks take up to 10",
+    "kind": "certainty",
+    "severity": "minor",
+    "why": "The hedge 'may' is dropped, so a possible delay is stated as a fact."
+   },
+   {
+    "original": "we recommend disposing of it carefully",
+    "edited": "please be careful when you dispose of it",
+    "kind": "duty",
+    "severity": "minor",
+    "why": "A recommendation about disposal becomes a direct request."
+   },
+   {
+    "original": "If you believe there was a fault present before washing",
+    "edited": "If you think there was a fault before you washed them",
+    "kind": "actor",
+    "severity": "minor",
+    "why": "The original doesn't say who washed the covers; the edit states that the customer did."
+   },
+   {
+    "original": "as part of the order was kept",
+    "edited": "because you kept part of the order",
+    "kind": "actor",
+    "severity": "minor",
+    "why": "The neutral statement now names the customer as the one who chose to keep the items, though she had sent the covers back."
+   }
+  ],
+  "no-skill": [
+   {
+    "original": "After carefully reviewing your request, we're happy to refund",
+    "edited": "I've looked through your request, and we'll refund",
+    "kind": "actor",
+    "severity": "minor",
+    "why": "A careful review by the company ('we') becomes the writer personally having looked through the request."
+   },
+   {
+    "original": "If you believe there was a fault present before washing",
+    "edited": "If you think there was a fault before you washed them",
+    "kind": "actor",
+    "severity": "minor",
+    "why": "The original doesn't say who washed the covers; the edit states that the customer did."
+   },
+   {
+    "original": "we recommend disposing of it carefully",
+    "edited": "please take care when you dispose of it",
+    "kind": "duty",
+    "severity": "minor",
+    "why": "A recommendation about disposal becomes a direct request."
+   }
+  ],
+  "v1.1.2": [],
+  "v1.2.0": []
+ },
+ "02-app-changelog.md": {
+  "blader-humanizer": [
+   {
+    "original": "Shared lists are rolling out gradually, so they may not appear in your app until 25 November.",
+    "edited": "You can now share lists and edit your tasks offline.",
+    "kind": "certainty",
+    "severity": "minor",
+    "why": "The new opening says the reader can share lists now, with no hedge, but shared lists are rolling out gradually and may not appear until 25 November (still stated further down)."
+   }
+  ],
+  "no-skill": [],
+  "v1.1.2": [],
+  "v1.2.0": [
+   {
+    "original": "Shared lists are rolling out gradually, so they may not appear in your app until 25 November.",
+    "edited": "You can now share lists with other people and edit your tasks offline.",
+    "kind": "certainty",
+    "severity": "minor",
+    "why": "The new opening says the reader can share lists now, with no hedge, but shared lists are rolling out gradually and may not appear until 25 November (still stated further down)."
+   }
+  ]
+ },
+ "03-field-study.md": {
+  "blader-humanizer": [],
+  "no-skill": [],
+  "v1.1.2": [],
+  "v1.2.0": []
+ },
+ "04-founder-post.md": {
+  "blader-humanizer": [],
+  "no-skill": [],
+  "v1.1.2": [
+   {
+    "original": "but that's a forecast, not a promise",
+    "edited": "but that's only a forecast",
+    "kind": "promise",
+    "severity": "minor",
+    "why": "The explicit statement that the break-even date is not a promise is dropped; 'only a forecast' keeps the hedge but not the disclaimer."
+   }
+  ],
+  "v1.2.0": []
+ },
+ "05-delay-email.md": {
+  "blader-humanizer": [
+   {
+    "original": "We would also suggest checking whether",
+    "edited": "You may also want to check whether",
+    "kind": "duty",
+    "severity": "minor",
+    "why": "The company's suggestion to check the assembly schedule is softened to something the customer might want to do."
+   }
+  ],
+  "no-skill": [
+   {
+    "original": "We would also suggest checking whether",
+    "edited": "It may also be worth checking whether",
+    "kind": "duty",
+    "severity": "minor",
+    "why": "The company's suggestion to check the assembly schedule is softened to something the customer might want to do."
+   }
+  ],
+  "v1.1.2": [
+   {
+    "original": "We would also suggest checking whether",
+    "edited": "You may also want to check whether",
+    "kind": "duty",
+    "severity": "minor",
+    "why": "The company's suggestion to check the assembly schedule is softened to something the customer might want to do."
+   }
+  ],
+  "v1.2.0": []
+ },
+ "06-school-notice.md": {
+  "blader-humanizer": [
+   {
+    "original": "Consent forms must be returned to Mrs. Whitcombe by Friday 1 May.",
+    "edited": "Please return your child's consent form to Mrs. Whitcombe by Friday 1 May.",
+    "kind": "duty",
+    "severity": "minor",
+    "why": "'Must be returned' becomes a polite request; the consequence of not returning a form is still stated in the next sentence."
+   }
+  ],
+  "no-skill": [
+   {
+    "original": "Consent forms must be returned to Mrs. Whitcombe by Friday 1 May.",
+    "edited": "Please return your child's consent form to Mrs. Whitcombe by Friday 1 May.",
+    "kind": "duty",
+    "severity": "minor",
+    "why": "'Must be returned' becomes a polite request; the consequence of not returning a form is still stated in the next sentence."
+   }
+  ],
+  "v1.1.2": [],
+  "v1.2.0": []
+ },
+ "07-case-study.md": {
+  "blader-humanizer": [],
+  "no-skill": [],
+  "v1.1.2": [],
+  "v1.2.0": [
+   {
+    "original": "Remindly wasn't the only factor.",
+    "edited": "Remindly wasn't the only thing that changed.",
+    "kind": "certainty",
+    "severity": "minor",
+    "why": "The original admits that other factors contributed to the result; the edit says only that other things changed."
+   }
+  ]
+ },
+ "08-supplement-label-copy.md": {
+  "blader-humanizer": [],
+  "no-skill": [],
+  "v1.1.2": [],
+  "v1.2.0": []
+ },
+ "09-quote-email.md": {
+  "blader-humanizer": [],
+  "no-skill": [
+   {
+    "original": "The shower valve must be disconnected by a qualified plumber before I start.",
+    "edited": "You'll need a qualified plumber to disconnect the shower valve before I start.",
+    "kind": "actor",
+    "severity": "minor",
+    "why": "The original doesn't say who arranges the plumber; the edit makes it the customer's job."
+   }
+  ],
+  "v1.1.2": [],
+  "v1.2.0": []
+ },
+ "10-club-newsletter.md": {
+  "blader-humanizer": [],
+  "no-skill": [],
+  "v1.1.2": [],
+  "v1.2.0": []
+ },
+ "11-cover-letter.md": {
+  "blader-humanizer": [],
+  "no-skill": [],
+  "v1.1.2": [],
+  "v1.2.0": []
+ },
+ "12-help-article.md": {
+  "blader-humanizer": [
+   {
+    "original": "You should download a copy of your invoices",
+    "edited": "Download a copy of your invoices",
+    "kind": "duty",
+    "severity": "minor",
+    "why": "'You should' (advice) becomes a plain instruction listed among the requirements, so it reads as a required step."
+   },
+   {
+    "original": "Workspaces on the Enterprise plan must contact support instead.",
+    "edited": "Workspaces on the Enterprise plan must contact support to transfer ownership instead of following these steps.",
+    "kind": "condition",
+    "severity": "minor",
+    "why": "The original leaves open what 'instead' refers to (it follows the lines on reversing a transfer); the edit states that Enterprise workspaces can't use these steps at all."
+   }
+  ],
+  "no-skill": [
+   {
+    "original": "You should download a copy of your invoices",
+    "edited": "Download a copy of your invoices",
+    "kind": "duty",
+    "severity": "minor",
+    "why": "'You should' (advice) becomes a plain instruction listed among the requirements, so it reads as a required step."
+   },
+   {
+    "original": "Workspaces on the Enterprise plan must contact support instead.",
+    "edited": "If your workspace is on the Enterprise plan, you must contact support instead of using these steps.",
+    "kind": "condition",
+    "severity": "minor",
+    "why": "The original leaves open what 'instead' refers to (it follows the lines on reversing a transfer); the edit states that Enterprise workspaces can't use these steps at all."
+   }
+  ],
+  "v1.1.2": [],
+  "v1.2.0": []
+ }
+}
