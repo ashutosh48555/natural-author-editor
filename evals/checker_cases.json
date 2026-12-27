@@ -1,0 +1,434 @@
+[
+ {
+  "id": "hedge-may",
+  "original": "The new cache may cut page load time for returning visitors.",
+  "edited": "Returning visitors get faster page loads with the new cache, which cuts load time.",
+  "expect": [
+   "certainty"
+  ]
+ },
+ {
+  "id": "hedge-early-tests",
+  "original": "In early tests, the model caught most of the duplicate invoices.",
+  "edited": "The model caught most of the duplicate invoices.",
+  "expect": [
+   "certainty"
+  ]
+ },
+ {
+  "id": "hedge-we-think",
+  "original": "We think the outage started in the payment service.",
+  "edited": "The outage started in the payment service.",
+  "expect": [
+   "certainty"
+  ]
+ },
+ {
+  "id": "hedge-planned",
+  "original": "We plan to ship offline mode in the spring release.",
+  "edited": "Offline mode ships in the spring release.",
+  "expect": [
+   "certainty"
+  ]
+ },
+ {
+  "id": "credit-helps",
+  "original": "The checklist helps nurses catch medication errors before discharge.",
+  "edited": "The checklist catches medication errors before discharge.",
+  "expect": [
+   "credit"
+  ]
+ },
+ {
+  "id": "credit-linked",
+  "original": "Longer onboarding was linked to higher retention in our survey.",
+  "edited": "Longer onboarding raised retention in our survey.",
+  "expect": [
+   "credit"
+  ]
+ },
+ {
+  "id": "limit-up-to",
+  "original": "Teams save up to 6 hours a week on reporting.",
+  "edited": "Teams save 6 hours a week on reporting.",
+  "expect": [
+   "limit"
+  ]
+ },
+ {
+  "id": "limit-at-least",
+  "original": "Keep at least 40 GB free before you start the upgrade.",
+  "edited": "Keep 40 GB free before you start the upgrade.",
+  "expect": [
+   "limit"
+  ]
+ },
+ {
+  "id": "limit-almost",
+  "original": "Almost 300 people signed the petition.",
+  "edited": "Over 300 people signed the petition.",
+  "expect": [
+   "limit"
+  ]
+ },
+ {
+  "id": "limit-words",
+  "original": "The repair takes up to three weeks.",
+  "edited": "The repair takes three weeks.",
+  "expect": [
+   "limit"
+  ]
+ },
+ {
+  "id": "scope-some",
+  "original": "Some customers saw duplicate charges on Tuesday.",
+  "edited": "Customers all saw duplicate charges on Tuesday.",
+  "expect": [
+   "scope"
+  ]
+ },
+ {
+  "id": "scope-most",
+  "original": "Most of the exports finished before midnight.",
+  "edited": "Every one of the exports finished before midnight.",
+  "expect": [
+   "scope"
+  ]
+ },
+ {
+  "id": "negation-lost",
+  "original": "The trial does not include phone support.",
+  "edited": "The trial includes phone support.",
+  "expect": [
+   "negation"
+  ]
+ },
+ {
+  "id": "negation-evidence",
+  "original": "There is no evidence that the supplement improves sleep in adults.",
+  "edited": "The supplement improves sleep in adults.",
+  "expect": [
+   "negation"
+  ]
+ },
+ {
+  "id": "condition-unless",
+  "original": "Refunds go back to the original card unless it has expired.",
+  "edited": "Refunds go back to the original card.",
+  "expect": [
+   "condition"
+  ]
+ },
+ {
+  "id": "condition-only-if",
+  "original": "You can transfer the ticket only if the organiser allows resale.",
+  "edited": "You can transfer the ticket, and the organiser allows resale.",
+  "expect": [
+   "condition"
+  ]
+ },
+ {
+  "id": "caveat-dropped",
+  "original": "The tool found 14 broken links. Results may differ on sites that need a login.",
+  "edited": "The tool found 14 broken links.",
+  "expect": [
+   "caveat"
+  ]
+ },
+ {
+  "id": "duty-softened",
+  "original": "Contractors must sign the safety form before entering the site.",
+  "edited": "Contractors should sign the safety form before entering the site.",
+  "expect": [
+   "duty"
+  ]
+ },
+ {
+  "id": "duty-hardened",
+  "original": "We recommend rotating the signing key every quarter.",
+  "edited": "You must rotate the signing key every quarter.",
+  "expect": [
+   "duty"
+  ]
+ },
+ {
+  "id": "sure-added",
+  "original": "The backup restored correctly in our last drill.",
+  "edited": "The backup is guaranteed to restore correctly, as our last drill showed.",
+  "expect": [
+   "certainty"
+  ]
+ },
+ {
+  "id": "number-changed",
+  "original": "Revenue rose 12% to $4.2 million last year.",
+  "edited": "Last year revenue climbed 21% to $4.2 million.",
+  "expect": [
+   "number"
+  ]
+ },
+ {
+  "id": "number-scale",
+  "original": "The grant is worth $2.6 million.",
+  "edited": "The grant is worth $2.6 billion.",
+  "expect": [
+   "number"
+  ]
+ },
+ {
+  "id": "number-invented",
+  "original": "Support tickets fell after the redesign.",
+  "edited": "Support tickets fell 30% after the redesign.",
+  "expect": [
+   "number"
+  ]
+ },
+ {
+  "id": "unit-changed",
+  "original": "Each cycle runs for 36 hours.",
+  "edited": "Each cycle runs for 36 days.",
+  "expect": [
+   "unit"
+  ]
+ },
+ {
+  "id": "numbers-swapped",
+  "original": "Group A had 18 dropouts and group B had 41 dropouts.",
+  "edited": "There were 41 dropouts in group A and 18 dropouts in group B.",
+  "expect": [
+   "swap"
+  ]
+ },
+ {
+  "id": "direction-reversed",
+  "original": "Churn went from 9% to 6% after the change.",
+  "edited": "After the change, churn went from 6% to 9%.",
+  "expect": [
+   "swap"
+  ]
+ },
+ {
+  "id": "date-changed",
+  "original": "Applications close on 5 July 2026.",
+  "edited": "Applications close on July 6, 2026.",
+  "expect": [
+   "date"
+  ]
+ },
+ {
+  "id": "time-changed",
+  "original": "The call starts at 3 PM.",
+  "edited": "The call starts at 3 AM.",
+  "expect": [
+   "time"
+  ]
+ },
+ {
+  "id": "quote-smoothed",
+  "original": "\"We have not turned a single patient away,\" the clinic said.",
+  "edited": "\"We haven't turned any patients away,\" the clinic said.",
+  "expect": [
+   "quotation"
+  ]
+ },
+ {
+  "id": "citation-lost",
+  "original": "Sleep debt accumulates over the working week [4].",
+  "edited": "Sleep debt accumulates over the working week.",
+  "expect": [
+   "citation"
+  ]
+ },
+ {
+  "id": "link-changed",
+  "original": "Read the guide at https://example.org/v2/setup before you begin.",
+  "edited": "Before you begin, read the guide at https://example.org/setup.",
+  "expect": [
+   "link"
+  ]
+ },
+ {
+  "id": "name-replaced",
+  "original": "The audit was led by Meera Iyer at Northwind.",
+  "edited": "The audit was led by an outside consultant at Northwind.",
+  "expect": [
+   "name"
+  ]
+ },
+ {
+  "id": "hedge-i-believe",
+  "original": "I believe you are the plant manager now.",
+  "edited": "I saw you are the plant manager now.",
+  "expect": [
+   "certainty"
+  ]
+ },
+ {
+  "id": "miss-role",
+  "original": "He supported the team that moved billing to the new system.",
+  "edited": "He led the team that moved billing to the new system.",
+  "expect": [
+   "credit"
+  ],
+  "known_miss": true
+ },
+ {
+  "id": "miss-blame",
+  "original": "The file was deleted during the sync.",
+  "edited": "We deleted the file during the sync.",
+  "expect": [
+   "negation"
+  ],
+  "known_miss": true
+ },
+ {
+  "id": "miss-promise",
+  "original": "We are looking into the missing parcel.",
+  "edited": "We will find the missing parcel.",
+  "expect": [
+   "certainty"
+  ],
+  "known_miss": true
+ },
+ {
+  "id": "miss-tense",
+  "original": "The apprenticeship opens next month.",
+  "edited": "The apprenticeship is open.",
+  "expect": [
+   "date"
+  ],
+  "known_miss": true
+ },
+ {
+  "id": "keep-filler",
+  "original": "It is important to note that the server restarts at 02:00 every night in order to apply updates.",
+  "edited": "The server restarts at 02:00 every night to apply updates.",
+  "expect": []
+ },
+ {
+  "id": "keep-not-just",
+  "original": "This is not just a calendar, it is a planning tool for teams of 5 to 50 people.",
+  "edited": "This is a planning tool for teams of 5 to 50 people.",
+  "expect": []
+ },
+ {
+  "id": "keep-number-form",
+  "original": "The pilot covered 1,200 homes and cost $5 million.",
+  "edited": "At a cost of $5,000,000, the pilot covered 1200 homes.",
+  "expect": []
+ },
+ {
+  "id": "keep-date-form",
+  "original": "The policy takes effect on 5 July 2026 at 3 PM.",
+  "edited": "From July 5, 2026, at 15:00, the policy takes effect.",
+  "expect": []
+ },
+ {
+  "id": "keep-hedge-swapped",
+  "original": "The new cache may reduce load time.",
+  "edited": "The new cache could reduce load time.",
+  "expect": []
+ },
+ {
+  "id": "keep-hedge-moved",
+  "original": "It is likely that the delay was caused by customs.",
+  "edited": "Customs probably caused the delay.",
+  "expect": []
+ },
+ {
+  "id": "keep-negation-word",
+  "original": "The form does not work on tablets.",
+  "edited": "The form is unusable on tablets, so it fails there.",
+  "expect": []
+ },
+ {
+  "id": "keep-condition-reworded",
+  "original": "If the payment fails, we retry it twice.",
+  "edited": "When a payment fails, we retry it twice.",
+  "expect": []
+ },
+ {
+  "id": "keep-limit-reworded",
+  "original": "Approximately 40 volunteers came.",
+  "edited": "About 40 volunteers came.",
+  "expect": []
+ },
+ {
+  "id": "keep-limit-same-side",
+  "original": "You need at least 8 GB of memory.",
+  "edited": "You need 8 GB of memory or more.",
+  "expect": []
+ },
+ {
+  "id": "keep-split",
+  "original": "The report, which covers 14 clinics and was finished in May 2026, shows that waiting times fell by 9%.",
+  "edited": "The report was finished in May 2026 and covers 14 clinics. Waiting times fell by 9%.",
+  "expect": []
+ },
+ {
+  "id": "keep-merged",
+  "original": "We tested 3 suppliers. We picked Alder Foods. They were the only one with weekend delivery.",
+  "edited": "Of the 3 suppliers we tested, we picked Alder Foods, the only one with weekend delivery.",
+  "expect": []
+ },
+ {
+  "id": "keep-reordered",
+  "original": "Priya wrote the parser. Tomas reviewed it. The bug was in neither.",
+  "edited": "Tomas reviewed the parser that Priya wrote, and neither of them put the bug there.",
+  "expect": []
+ },
+ {
+  "id": "keep-quote",
+  "original": "The mayor called it \"a small but useful step\" and moved on.",
+  "edited": "\"A small but useful step,\" the mayor said, and moved on.",
+  "expect": []
+ },
+ {
+  "id": "keep-active",
+  "original": "The invoices were sent by the finance team on Monday.",
+  "edited": "The finance team sent the invoices on Monday.",
+  "expect": []
+ },
+ {
+  "id": "keep-closer",
+  "original": "The export now includes tags. In conclusion, this enhancement represents a significant step forward in our journey.",
+  "edited": "The export now includes tags.",
+  "expect": []
+ },
+ {
+  "id": "keep-duty",
+  "original": "Visitors must wear a badge.",
+  "edited": "Visitors are required to wear a badge.",
+  "expect": []
+ },
+ {
+  "id": "keep-help",
+  "original": "The guide helps new hires set up their laptop.",
+  "edited": "With the guide, new hires can set up their laptop.",
+  "expect": []
+ },
+ {
+  "id": "keep-code",
+  "original": "Run `make test` before you push to `main`.",
+  "edited": "Before pushing to `main`, run `make test`.",
+  "expect": []
+ },
+ {
+  "id": "keep-word-number",
+  "original": "There are three ways to reach us.",
+  "edited": "You can reach us in 3 ways.",
+  "expect": []
+ },
+ {
+  "id": "keep-greeting",
+  "original": "Hi Sam, I hope this email finds you well. The contract is attached. Please do not hesitate to reach out if you have any questions.",
+  "edited": "Hi Sam, the contract is attached. Call me if anything is unclear.",
+  "expect": []
+ },
+ {
+  "id": "keep-heading",
+  "original": "## Unlocking the Power of Seamless Exports\n\nExports finish in under 2 minutes.",
+  "edited": "## Exports\n\nExports finish in under 2 minutes.",
+  "expect": []
+ }
+]
