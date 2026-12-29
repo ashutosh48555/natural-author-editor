@@ -1,0 +1,31 @@
+name: The checker got an edit wrong
+description: It missed a claim that changed, or flagged an edit that was fine.
+labels: ["checker"]
+body:
+  - type: dropdown
+    id: what
+    attributes:
+      label: What happened
+      options:
+        - It missed a claim that changed
+        - It flagged a faithful edit
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: Original sentence
+      description: Leave out anything private, or change the names and numbers.
+    validations:
+      required: true
+  - type: textarea
+    id: after
+    attributes:
+      label: Edited sentence
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output of check_edit.py
+      render: text

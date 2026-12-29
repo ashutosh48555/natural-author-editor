@@ -1,0 +1,23 @@
+name: The rewrite was bad
+description: The skill changed the meaning, sounded generated, or edited too much.
+labels: ["skill"]
+body:
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: Draft and what you asked
+      description: Leave out anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: after
+    attributes:
+      label: What came back, and what is wrong with it
+    validations:
+      required: true

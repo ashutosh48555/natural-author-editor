@@ -1,0 +1,15 @@
+{
+  "name": "natural-author-editor",
+  "owner": {
+    "name": "Ashutosh Kumar Singh",
+    "url": "https://github.com/ashutosh48555"
+  },
+  "description": "The natural-author-editor skill as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "natural-author-editor",
+      "source": "./",
+      "description": "Make a draft sound like its author, then check that the edit didn't change what it says."
+    }
+  ]
+}

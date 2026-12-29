@@ -1,0 +1,13 @@
+{
+  "name": "natural-author-editor",
+  "version": "1.2.0",
+  "description": "Make a draft sound like its author, then check that the edit didn't change what it says.",
+  "author": {
+    "name": "Ashutosh Kumar Singh",
+    "url": "https://github.com/ashutosh48555"
+  },
+  "homepage": "https://github.com/ashutosh48555/natural-author-editor",
+  "repository": "https://github.com/ashutosh48555/natural-author-editor",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanizer", "fact-check", "agent-skill"]
+}
